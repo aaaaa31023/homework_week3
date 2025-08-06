@@ -1,0 +1,232 @@
+.nav-bg-img {
+  background-image: url(/assets/images/hero-section/Banner-lg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 800px;
+  padding: 100px 0;
+  position: relative;
+  .nav-content {
+    position: absolute;
+    top: 289px;
+    left: 200px;
+  }
+}
+
+/* 預設桌機不顯示 */
+.mobile-only {
+  display: none;
+}
+
+/* 手機版顯示並讓兩個按鈕貼齊左右 */
+@media (max-width: 767px) {
+  .mobile-only {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .mobile-only li {
+    flex: 1; /* 各佔 50% */
+  }
+
+  .sub-nav-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8fecf; /* 替代 bg-primary-200 */
+    color: #000; /* 替代 text-neutral-900 */
+    height: 48px;
+    width: 100%; /* 填滿 li */
+    padding: 0;
+    text-align: center;
+    font-weight: bold;
+  }
+
+  .sub-nav {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.product-card {
+  position: relative;
+  // 父層設定relative
+  .product-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 8px 12px;
+    background-color: var(--primary-100);
+    font-style: 14px;
+    color: var(--primary-400);
+  }
+}
+
+.hot-sale-title {
+  // 讓標題字貼齊
+  padding-left: 12px;
+}
+
+.banner {
+  text-align: center;
+  background-image: url(/assets/images/co-branding/co-branding-lg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 100px 0;
+  position: relative;
+
+  .star-img {
+    position: absolute;
+    width: 48px;
+    // 與上方距離68
+    top: 68px;
+    // 從一半到他最左的位子
+    left: calc(50% - 397px);
+  }
+
+  .sparkle-img {
+    position: absolute;
+    width: 76px;
+    bottom: 132px;
+    // 從一半到他最左的位子
+    right: calc(50% - 357px);
+  }
+}
+
+.category {
+  position: relative;
+  .category-text {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+// 新品的格線系統
+.new-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -6px;
+}
+
+.new-col-6 {
+  width: calc(100% / 12 * 6);
+  padding: 6px;
+}
+
+.new-col-12 {
+  width: calc(100% / 12 * 12);
+  padding: 6px;
+}
+
+// 推薦的格線系統
+.inspiration-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -4px;
+}
+
+.inspiration-col-4 {
+  width: calc(100% / 12 * 4);
+  padding: 4px;
+}
+
+.inspiration-col-6 {
+  width: calc(100% / 12 * 6);
+  padding: 4px;
+}
+
+.inspiration-col-12 {
+  width: calc(100% / 12 * 12);
+  padding: 4px;
+}
+
+@media (max-width: 767px) {
+  .nav-bg-img {
+    padding: 155px 24px;
+
+    background-image: url(/assets/images/hero-section/Banner-sm.png);
+
+    .btn {
+      padding: 12px 24px;
+    }
+    .nav-content {
+      top: 155px;
+      left: 24px;
+    }
+  }
+  .hot-sale-title-md {
+    // 讓標題字貼齊
+    padding-left: 0px;
+  }
+
+  .inspiration-md {
+    // 讓標題字貼齊
+    padding-left: 12px;
+  }
+  .product-md-row {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-left: -8px;
+    margin-right: -8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox 隱藏滾動條 */
+  }
+
+  .product-md-row::-webkit-scrollbar {
+    display: none; /* Chrome/Safari 隱藏滾動條 */
+  }
+
+  .product-md-col {
+    flex: 0 0 auto;
+    min-width: 316px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .banner {
+    padding: 64px 0;
+    background-image: url(/assets/images/co-branding/co-branding-sm.png);
+    overflow: hidden;
+
+    .btn {
+      padding: 12px 28px;
+    }
+    .star-img {
+      top: 32px;
+      left: -20px;
+    }
+    .sparkle-img {
+      bottom: 104px;
+      right: -28px;
+    }
+  }
+
+  .inspiration-row {
+    flex-wrap: nowrap;
+    margin: 0 -8px;
+    scrollbar-width: none; /* Firefox 隱藏滾動條 */
+    img {
+      min-width: 300px;
+    }
+  }
+
+  .inspiration-col-4,
+  .inspiration-col-6,
+  .inspiration-col-12 {
+    // 先清除樣式
+    width: unset;
+    // padding16除2=8(一個卡牌)
+    padding: 0 8px;
+  }
+}

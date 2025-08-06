@@ -1,0 +1,202 @@
+/* 字體 */
+@import url("https://fonts.googleapis.com/css2?family=Castoro:ital@0;1&family=Noto+Sans+TC:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif+TC:wght@200..900&family=Tourney:ital,wdth,wght@0,75,100..900;1,75,100..900&display=swap");
+
+.noto-serif-tc {
+  font-family: "Noto Serif TC", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 16px 0px;
+}
+
+.display1 {
+  /* Display/Display 1 */
+  font-family: "Noto Sans TC";
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 76.8px */
+  letter-spacing: 3.2px;
+}
+
+.display2 {
+  /* Display/Display 2 */
+  font-family: "Noto Sans TC";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 57.6px */
+  letter-spacing: 2.4px;
+}
+
+.h1 {
+  /* TW/Headings/H1 */
+  font-family: "Noto Sans TC";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 48px */
+  letter-spacing: 2px;
+}
+
+.h2 {
+  /* TW/Headings/H2 */
+  font-family: "Noto Sans TC";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 38.4px */
+  letter-spacing: 1.6px;
+}
+.h3 {
+  /* TW/Headings/H3 */
+  font-family: "Noto Sans TC";
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 33.6px */
+  letter-spacing: 1.4px;
+}
+
+.h4 {
+  /* TW/Headings/H4 */
+  font-family: "Noto Sans TC";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 28.8px */
+  letter-spacing: 1.2px;
+}
+
+.h5 {
+  /* TW/Headings/H5 */
+  font-family: "Noto Sans TC";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 24px */
+  letter-spacing: 1px;
+}
+
+.h6 {
+  /* TW/Headings/H6 */
+  font-family: "Noto Sans TC";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 19.2px */
+  letter-spacing: 0.8px;
+}
+.lg {
+  /* TW/Label/lg */
+  font-family: "Noto Sans TC";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 30px */
+  letter-spacing: 1px;
+}
+
+.md {
+  /* TW/Paragraph/md */
+  font-family: "Noto Sans TC";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 24px */
+  letter-spacing: 0.8px;
+}
+.sm {
+  /* TW/Label/sm */
+  font-family: "Noto Sans TC";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 21px */
+  letter-spacing: 0.7px;
+}
+
+/* 字體顏色 */
+.text-white {
+  color: var(--neutral-0);
+}
+
+.text-primary-300 {
+  color: var(--primary-300);
+}
+
+.text-primary-400 {
+  color: var(--primary-400);
+}
+
+.text-neutral-100 {
+  color: var(--neutral-100);
+}
+
+.text-neutral-500 {
+  color: var(--neutral-500);
+}
+
+.text-neutral-600 {
+  color: var(--neutral-600);
+}
+
+.text-neutral-900 {
+  color: var(--neutral-900);
+}
+.text-danger {
+  color: var(--danger-300);
+}
+
+.bg-primary-200 {
+  background: var(--primary-200);
+}
+
+.bg-primary-100 {
+  background: var(--primary-100);
+}
+
+@media (max-width: 767px) {
+  .h1-md {
+    font-size: 40px;
+  }
+  .h2-md {
+    font-size: 32px;
+  }
+  .h3-md {
+    font-size: 28px;
+  }
+  .h4-md {
+    font-size: 24px;
+  }
+  .h5-md {
+    font-size: 20px;
+  }
+  .h6-md {
+    font-size: 16px;
+  }
+  .text-md-md {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .h3-sm {
+    font-size: 28px;
+  }
+  .h4-sm {
+    font-size: 24px;
+  }
+  .h5-sm {
+    font-size: 20px;
+  }
+  .h6-sm {
+    font-size: 16px;
+  }
+}

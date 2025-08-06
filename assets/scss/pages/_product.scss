@@ -1,0 +1,280 @@
+/* 產品圖片 */
+.product-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -4px;
+  margin-right: -4px;
+}
+
+.product-col {
+  width: calc(100% / 12 * 6);
+  padding-right: 4px;
+  padding-left: 4px;
+}
+
+/* 產品顏色 */
+.product-color {
+  width: 64px;
+  text-align: center;
+  color: var(--neutral-600);
+}
+
+/* 尺寸選擇 */
+.bnt-border {
+  border: 1px solid var(--neutral-500);
+  width: 160px;
+}
+
+.active,
+.active:hover {
+  border-color: var(--neutral-900);
+}
+
+.btn-dark {
+  background-color: var(--neutral-900);
+  color: var(--neutral-0);
+  width: 50%;
+}
+.btn-light {
+  border: 1px solid var(--neutral-900);
+  width: 50%;
+}
+.product-action {
+  display: flex;
+  gap: 8px;
+}
+.bi {
+  padding-right: 8px;
+}
+.product-othersize {
+  width: 306px;
+}
+
+.section-lined {
+  border-bottom: 1px solid var(--neutral-300);
+}
+
+.footer {
+  text-align: center;
+}
+.btn-dark2 {
+  background-color: var(--neutral-900);
+  color: var(--neutral-0);
+}
+
+.left {
+  margin-right: auto; /* 把它推到左邊 */
+}
+.right {
+  margin-left: 10px;
+}
+.h-30 {
+  height: 30px;
+}
+
+// 貼上
+
+// @media (max-width: 767px) {
+//   /* 改為 column 排版 */
+//   .row {
+//     flex-direction: column;
+//   }
+
+//   .col-7,
+//   .col-5 {
+//     width: 100%;
+//   }
+
+//   .product-row {
+//     display: flex;
+//     flex-direction: column;
+//     margin-left: 0;
+//     margin-right: 0;
+//   }
+
+//   .product-col {
+//     width: 100%;
+//     padding: 0;
+//   }
+
+//   /* 產品文字說明區塊留白 */
+//   .word {
+//     padding: 0 16px;
+//   }
+
+//   /* 價格與刪除線排版微調 */
+//   .text-primary {
+//     display: inline-block;
+//     margin-right: 8px;
+//   }
+
+//   .text-primary del {
+//     font-size: 14px;
+//   }
+
+//   /* 商品顏色與尺寸選擇改為換行呈現 */
+//   .product-color {
+//     width: 48%;
+//     margin-bottom: 16px;
+//   }
+
+//   .d-f {
+//     display: flex;
+//     flex-wrap: wrap;
+//     justify-content: flex-start;
+//   }
+
+//   .f-w {
+//     flex-wrap: wrap;
+//   }
+
+//   .bnt-border {
+//     width: 100%;
+//   }
+
+//   /* 收藏與預約按鈕改為垂直排列 */
+//   .product-action {
+//     flex-direction: column;
+//   }
+
+//   .product-action .btn {
+//     width: 100%;
+//   }
+
+//   /* 推薦商品樣式縮小 */
+//   .product-othersize {
+//     width: 48%;
+//     margin-bottom: 24px;
+//   }
+
+//   /* 商品材質與說明區塊留白 */
+//   ul {
+//     padding: 0 16px;
+//   }
+
+//   /* 麵包屑縮排 */
+//   nav {
+//     padding: 0 16px;
+//   }
+// }
+
+@media (max-width: 767px) {
+  /* 主圖改為全寬呈現 */
+  .product-col img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 24px;
+  }
+
+  /* 排版從左右改成上下 */
+  .row,
+  .product-row {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    gap: 24px; /* 增加區塊間距 */
+  }
+
+  .col-7,
+  .col-5,
+  .product-col {
+    width: 100%;
+    // padding: 0 16px;
+    box-sizing: border-box;
+  }
+
+  /* 價格樣式調整 */
+  .text-primary {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+
+  .text-primary del {
+    font-size: 14px;
+    color: #999;
+  }
+
+  /* 顏色選擇區塊排版 */
+  .product-color {
+    display: inline-block;
+    width: 48%;
+    margin-bottom: 12px;
+  }
+
+  /* 尺寸按鈕格線調整 */
+  .size-select {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .size-select button {
+    flex: 1 0 30%;
+    min-width: 100px;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  /* 行動裝置按鈕調整 */
+  .product-action {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .product-action .btn {
+    width: 100%;
+  }
+
+  /* 麵包屑導航文字縮排 */
+  nav.breadcrumb {
+    padding: 0 16px;
+    font-size: 12px;
+  }
+
+  /* 推薦商品改為兩個一列 */
+  .product-othersize {
+    width: 50%;
+  }
+
+  /* 補充卡片邊框與陰影 */
+  .product-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+}
+@media (max-width: 767px) {
+  .product-row .product-col:not(:first-child) {
+    display: none;
+  }
+  /* 手機板 - 橫向滾動 */
+
+  .product-md-row {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+  }
+
+  .product-md-row li {
+    flex: 0 0 auto;
+    min-width: 200px; /* 可以依圖片大小調整 */
+    scroll-snap-align: start;
+  }
+}
+
+/* 電腦板 - 正常橫排且不滾動 */
+@media screen and (min-width: 768px) {
+  .product-md-row {
+    overflow-x: visible;
+    flex-wrap: wrap;
+  }
+
+  .product-md-row li {
+    min-width: auto;
+  }
+}

@@ -1,0 +1,54 @@
+.category .active {
+  color: var(--primary-400);
+}
+.page-item .btn {
+  padding: 8px 15px;
+  border-radius: 0px;
+}
+.page-item .active {
+  background-color: var(--primary-300);
+  font-weight: 500;
+}
+.page-item .disabled {
+  color: var(--neutral-500);
+}
+.logo {
+  margin-right: auto;
+}
+
+.hr {
+  color: var(--neutral-300);
+}
+
+.left {
+  margin-right: auto; /* 把它推到左邊 */
+}
+.right {
+  margin-left: 10px;
+}
+.h-30 {
+  height: 30px;
+}
+/* 貼上 */
+
+.section-lined {
+  border-bottom: 1px solid var(--neutral-300);
+}
+
+.footer {
+  text-align: center;
+}
+.btn-dark2 {
+  background-color: var(--neutral-900);
+  color: var(--neutral-0);
+}
+
+.left {
+  margin-right: auto; /* 把它推到左邊 */
+}
+.right {
+  margin-left: 10px;
+}
+.h-30 {
+  height: 30px;
+}

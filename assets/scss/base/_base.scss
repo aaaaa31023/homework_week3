@@ -1,0 +1,30 @@
+/* 標籤的基本樣式 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", "Noto Sans TC", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  color: var(--neutral-900);
+  overflow-x: hidden;
+}
+
+img {
+  vertical-align: middle;
+  max-width: 100%;
+  height: auto;
+  /* 高度auto不會變形 */
+}
+
+a {
+  color: var(--neutral-900);
+  text-decoration: none;
+  color: #000;
+  display: block;
+  font-weight: 500;
+}
