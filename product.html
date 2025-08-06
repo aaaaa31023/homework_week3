@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>product</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script type="module" crossorigin src="/web-layout-training-vite/assets/main-DiP8FwWK.js"></script>
+    <link rel="stylesheet" crossorigin href="/web-layout-training-vite/assets/main-TD1EdKtO.css">
+  </head>
+  <body>
+    <!-- 導覽列 -->
+<nav class="container py-16 py-sm-12 d-f a-c j-b">
+  <ul class="d-f a-c">
+    <li class="mr-48">
+      <a href="index.html">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMIAAABFCAYAAAAYVDlRAAAACXBIWXMAABCcAAAQnAEmzTo0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAlaSURBVHgB7ZzPbxvHFcffW5I2ZSCNiuRQNEC8QiyHag9SLkGBAhHTYy9REaDX0uceJKeHHkXfepEl9w+oqUsvPUS69GoaaE89lO7Bpi2n3AToj0PT0g0Q0Ta5L2+GS3J3ucvdJYcKTbwPIJFcDndmd+bNvPd9QwIIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiBkA0EQFph7tLea6+ImAZbVa0RqfJA/PAXDiCEIC8v9F7/aJYAqP10NvEHksEFUty8dHoMhxBCEheT+80/2CbE6qQwSG8Pl27fAAGIIwsJx73zPxlyulaashW75g8LhfZgRCwRhwcCctZ+2rEtYAQPkwSB2qWRDF37hP+Y8bU5cuuxrP/iIL2drdIQaztPHp5POGYsFDoLbaD158iCuyNr1H26S29uBJBDb7Is2oNt54DhOG2LbXwp0GlruyaT6oz7DddyJq4PLbnNbtrjHt4LtIy7PbeRrBpf/ItqZ6d7FENd/ul0W2Fy3re+Vbo+Has+gmT10iM6f+dtm21urkO/sxlQJfzh4slMo9ufoN9+6Am+XvsN/r8WURtWXN2BGjBoC3/SrOO7XTfbh0N1BGFk1uVDjh9OEc0ZD6l8O7PWSg10st1qPPh8rQr33Up8P2XMsrKhOr8YNiPC5iKwKP6xNPm2oflyp8f+oQXyXy5b1ASvsxXqvyXuq2vlOqeZ81hwNiiz3Lp7Addu2zYO4+Klu16Bu3Q4ca5omr16uwNrahj3sj2JnlQ2kCjH88XefjR17860V+PXdH+nHEKtggKV0jdiwbLaHBt/8q2AANZjsaxuHqcpy3WMz/jR19uDe0AjSfkbN0POmUDzM2i4T/Ocf57D/8Z/gi+b/w2+1wQDLGyMgrFKOamAIXhz2tDuQqmrcm8UI+/WgDQuGcmn8q/dF8/VXL+H3v3kYPnwCBjDrGl0QRPTh+EFc5RlRzdr24BB32pZayif5+EyDz3cz4vj2uFtByh9NVihGRvghTAWOxTDcxmpk3XzdYBG7B/g6++bB6+wWH1ChcyPiM5vKsAOHgJL97HxnMyw0IsGJy3Fd4mep82zi274+ff+n37v6k5/btf7AfwRf/vN8WO7xX/7LBtGFK6/1h26hoPMMM/NKGgL76/Wo4+xXN9j3HMluPCD5Ttn8bEJHUTvmfHWemQP+PKqgNSXKfVAzO587u7SHemAPX5JLyvfPrJc7TkMZRi183FtxAobgnDVrkBWC9t+fPvoZGMDfB85vm/DLg09sIqyqmGD/4z8Hyn7x6BmU3n9DZZmrP8bbn4MBlso1cppNh8ePEzjo5jZhWhACN5nT/NkCM4SaDi5nJXxNiwKa8c+j2C7cvsUrfOXt0uvOG98PBsj/dr5u8zSxp8qAISSPMBF2N/yvgDJ1vA7a88VdEKZiO39wXL50sPblv84d//Ha/t/2ti8d3AGDLJ8hUEhOQ2uqWUvN5Dzww350isAMA/Up12rt+vXpV6V+zaldsqXEUJ9O4pWMEeLQ2nsvrCu7E4M0Dhy32Ge+Fz7sxQO+c2Ebu1aiIZDr7qGFR/7Pkmup1+kDZ1IJKn9brB3OEdyNdpGI4yKrEZUzmTs8QO3rpX7CzvUSfB6cWGzDy1w7nEzLylR9OgWvpCFE6/TESRoYU1viAushHFAjJOniamCqBN3D5MHGcQUrIEehILtsr7+765w9Trmcq5UnGMyycVXiKlS9OCnpNzfUvSOs9Z+HEn6U85JpxTqkmASGBhWuohehCnU7ySpVRl5JQ4jOlo7vH1RqCxiAZ/kTdDH9rNYt3oHC8wr4pVyyquxuHaeZHZXSZK9vNPiKsqhUVaVyXbgxGGJoUAloBW2GFSaOpQ2WOfvv8OCtJpfUA7w+/udf5rFCeaqnTZIp2ZJXhUqwGl7e8yvpM845UrKkAxlQiTwjKtXCwu6pO/OWkUjMrgjYezbzKTGNMoNqabSVOxT1Lge1NexiNZ3f7DZaZ82xpbu/Mez5p7zil3WNgHaWJJme1a9tHPkTV152OkXA7UnBAGvaZXBpi+OEqNXBBt+qo40tV/yInx3DRcB5BEKfgEAhw1XyM9H/IBWqT+NFATWx8XJww2k15xILmTWEXK7NgU2AxMwuoR30apJdkNbZw/cG54b8Fc4Ah9QcgtqswaOa1ZXfze2pD1uWLlM9onv5luci+YPuI8iA86SpBnXkwNZbHgrPW4Hz4wXsNxrV1eZEXHJGOgWjPuXgOM/XMMyYK6yGc/bQeFzgx6whdIpt7vjAIcQVpcXHDxwMS2PptXpvQJ7yzFsfzNx9tOyZPaMbPj/P6mvrG6MDKjhMup5A+9iY1t+tIljDwc/tTO33pzt/6eTb3P9jGsfRK6EDF4zRGMFL6QcGCVlUjiuvpLGxgJBw4l7+aPQ+nCFKbjSx81S7RzOilCIiHXcIC4zxYJk7PbiEIVRiC0d9aWQKaczbzxM2wCrMSv7F2G5TpYtDVvJkxH2IRLmW3xZk5rsAi8Ac5FOqg0+X72vopRa4rAcPE0Ls+yHuhJd0Doga00pjY9o9Kz3sz99MOp/aPxS9vZrzEugeBTa/aW8se/tU4KvijSxfkmH5dJeDQ2cQMw0SVIEW5qgSdAlhPGCdJ+wq6kRfLsWK96JzOg/Z0xTmDSHPgV0oCaL33Fj+XZAY/VmXMgWSAfravYoNRrNUf5/PRF1du2Y4CogD74ShGfISEbmFhHYdqW/ajOrOjfUWRrSR5cU6zIs8q0AhMUQn+mjCqj8suGKDoS/RzAPjrpGa/by985nwthpPLfv1tfvglmOTurqW77qdqTd6ReYWDKPu4Ty3WvT7djnjnbkk1FR2M4sxELEL0uvchFnBbtCQdBLLyO7POnahPOvSrmIZHkip8ghpZOQQdSP3MIl+vOPAkjG3LRbKGFgVOubYYFv/AgNi+NfK2ryuOvDyfPK2A16OqZvOqJyzswb71nt8bp+uTqHdoLm/kturQhpUQugl1D1JL5KwwQe+GBRF9/INyocEgYhvb7Gu/l2OK8paT0faHOQHtJs5qIt1fNfVccRp4p4qPxnuaZhhou+djR32w7Z1v5Jvw536RQug/vW43q9bdFVs5UuEsczO96AKgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAsJ98ArHi7EWK9FVAAAAAASUVORK5CYII=" alt="Logo" />
+      </a>
+    </li>
+    <li class="mr-40 d-sm-none">
+      <a href="products.html" class="py-12">商品列表</a>
+    </li>
+    <li class="d-sm-none">
+      <a href="story.html" class="py-12">品牌故事</a>
+    </li>
+  </ul>
+  <a href="#" class="py-12"><i class="bi bi-person"></i></a>
+</nav>
+<!-- 導覽列 end-->
+
+    <main class="container">
+      <div class="row py-64">
+        <!-- 產品圖片 -->
+        <div class="col-7">
+          <div class="product-row">
+            <div class="product-col mb-8">
+              <img src="/web-layout-training-vite/assets/Main-image-Dj7JKXey.png" alt="商用圖片" />
+            </div>
+            <div class="product-col mb-8">
+              <img src="/web-layout-training-vite/assets/Main-image-1-r0w_cgz3.png" alt="商用圖片" />
+            </div>
+            <div class="product-col mb-8">
+              <img src="/web-layout-training-vite/assets/Main-image-2-CXRIJlMp.png" alt="商用圖片" />
+            </div>
+            <div class="product-col mb-8">
+              <img src="/web-layout-training-vite/assets/Main-image-3-DGb0D5xJ.png" alt="商用圖片" />
+            </div>
+            <div class="product-col mb-8">
+              <img src="/web-layout-training-vite/assets/Main-image-4-_eXA5VnB.png" alt="商用圖片" />
+            </div>
+            <div class="product-col mb-8">
+              <img src="/web-layout-training-vite/assets/Main-image-5-DA-K3KbM.png" alt="商用圖片" />
+            </div>
+            <div class="product-col">
+              <img src="/web-layout-training-vite/assets/Main-image-6-BpP4_XOq.png" alt="商用圖片" />
+            </div>
+            <div class="product-col">
+              <img src="/web-layout-training-vite/assets/Main-image-7-CcAfj_ws.png" alt="商用圖片" />
+            </div>
+          </div>
+        </div>
+        <!-- 產品描述 -->
+        <div class="col-5">
+          <!-- 麵包屑導覽 -->
+          <nav class="mb-24">
+            <ol class="d-f">
+              <li class="breadcrumb-item">
+                <a href="index.html" class=".breadcrumb-link text-neutral-600"
+                  >首頁</a
+                >
+              </li>
+              <li class="breadcrumb-item text-neutral-600">女鞋</li>
+              <li class="breadcrumb-item text-neutral-600">滑板鞋</li>
+              <li class="breadcrumb-item">Platform 404</li>
+            </ol>
+          </nav>
+          <!-- 麵包屑導覽 完-->
+          <div class="word mb-32">
+            <h2 class="h2 mb-16">Platform 404</h2>
+            <p class="h5 text-primary mb-16 text-primary-400 mr-8 py-16">
+              NT$2,600 <del class="text-neutral-500 sm">NT$3,200</del>
+            </p>
+            <p class="mb-12">
+              Platform 404
+              以柔和奶白為底，搭配深藍色皮革點綴，走在街上自帶回頭率。鞋型採用復古運動風輪廓，結合輕量厚底與柔軟泡棉鞋舌，兼顧美感與舒適。
+            </p>
+            <p>
+              鞋身選用柔軟皮革材質，打造出清新卻不失個性的氛圍，並以鞋面透氣孔設計提升穿著體驗，兼顧質感與舒適度，適合日常長時間著用。無論是街頭穿搭、日常通勤或週末出遊都能輕鬆駕馭。
+            </p>
+          </div>
+          <div class="mb-32">
+            <h3 class="mb-8 md">顏色</h3>
+            <div class="d-f">
+              <div class="product-color mr-8">
+                <img
+                  src="/web-layout-training-vite/assets/Product-Card-5-R0LIsGpW.png"
+                  alt="藍色"
+                  class="mb-4"
+                />
+                <p>藍色</p>
+              </div>
+              <div class="product-color">
+                <img
+                  src="/web-layout-training-vite/assets/Product-Card-1-BIZSW1nx.png"
+                  alt="卡其色"
+                  class="mb-4"
+                />
+                <p>卡其色</p>
+              </div>
+            </div>
+          </div>
+          <!-- 產品尺寸 -->
+          <div class="mb-48">
+            <p class="md mb-8">尺寸</p>
+            <div class="d-f f-w g-8 mb-8">
+              <button type="button" class="btn bnt-border active">
+                35(22.5cm)
+              </button>
+              <button type="button" class="btn bnt-border">36(23.0cm)</button
+              ><button type="button" class="btn bnt-border">37(23.5cm)</button
+              ><button type="button" class="btn bnt-border">38(24.0cm)</button
+              ><button type="button" class="btn bnt-border">39(24.5cm)</button
+              ><button type="button" class="btn bnt-border">40(25.0cm)</button
+              ><button type="button" class="btn bnt-border">41(26.0cm)</button
+              ><button type="button" class="btn bnt-border" disabled>
+                42(26.5cm)</button
+              ><button type="button" class="btn bnt-border" disabled>
+                43(27.0cm)
+              </button>
+            </div>
+            <p class="text-danger sm">僅剩 3 雙</p>
+          </div>
+          <!-- 收藏預約 -->
+          <div class="product-action mb-32">
+            <button type="button" class="btn btn-light">
+              <i class="bi bi-heart"></i>加入收藏
+            </button>
+            <button type="button" class="btn btn-dark">
+              <i class="bi bi-handbag"></i>門市預約試穿
+            </button>
+          </div>
+          <!-- 商品材質 -->
+          <ul>
+            <li class="py-12">
+              <p class="md text-neutral-900 mb-4">商品材質</p>
+              <p class="md text-neutral-600">
+                鞋面：合成皮革（Synthetic Leather）<br />
+                內裡：透氣網布材質，提升舒適與排汗性 <br />鞋底：EVA
+                輕量發泡橡膠，具備良好緩震與止滑效果<br />
+                鞋帶：聚酯纖維，耐拉扯不易鬆脫
+              </p>
+            </li>
+            <hr />
+            <li class="py-12">
+              <p class="md text-neutral-900 mb-4">購買須知</p>
+              <p class="md text-neutral-600">
+                商品顏色因螢幕顯示可能略有差異，請以實品為準。<br />
+                建議首次穿著前試穿確認尺寸，避免影響退換貨權益。
+                <br />本商品為限量發售，庫存有限，如需更換尺寸請儘早聯繫客服協助處理。<br />
+              </p>
+            </li>
+            <hr />
+            <li class="py-12">
+              <p class="md text-neutral-900 mb-4">商品材質</p>
+              <p class="md text-neutral-600">
+                建議以乾布或微濕軟布擦拭表面汙漬，避免機洗或長時間浸水。<br />
+                收納時請放置於乾燥通風處，避免日曬及高溫導致變形或龜裂。 <br />
+                若需深層清潔，建議使用中性清潔劑並搭配柔刷輕刷，勿使用漂白水或強酸強鹼清潔劑。<br />
+              </p>
+            </li>
+            <hr />
+          </ul>
+        </div>
+
+        <!-- 你可能也會喜歡 -->
+        <div class="py-48">
+          <h4 class="h4 text-neutral-900 mb-16">你可能也喜歡...</h4>
+          <ul
+            class="d-f g-24 scroll-px-12 flex-md-nowrap overflow-x-md-auto product-md-row"
+          >
+            <li class="product-othersize px-md-12">
+              <img
+                src="/web-layout-training-vite/assets/Product-Card-2-GyU4Ri4z.png"
+                class="mb-12"
+                alt="商用圖片"
+              />
+              <p class="h6 text-neutral-900">VM001</p>
+              <p class="md text-neutral-900">NT$2,600</p>
+            </li>
+            <li class="product-othersize px-md-12">
+              <img
+                src="/web-layout-training-vite/assets/Product-Card-3-D5oUDoCo.png"
+                class="mb-12"
+                alt="商用圖片"
+              />
+              <p class="h6 text-neutral-900">Melty Kiss</p>
+              <p class="md text-neutral-900">NT$4,000</p>
+            </li>
+            <li class="product-othersize px-md-12">
+              <img
+                src="/web-layout-training-vite/assets/Product-Card-4-DwcqQOg6.png"
+                class="mb-12"
+                alt="商用圖片"
+              />
+              <p class="h6 text-neutral-900">BOOMBLOK</p>
+              <p class="md text-neutral-900">NT$3,200</p>
+            </li>
+            <li class="product-othersize px-md-12">
+              <img
+                src="/web-layout-training-vite/assets/Product-Card-7-C5XsOByI.png"
+                class="mb-12"
+                alt="商用圖片"
+              />
+              <p class="h6 text-neutral-900">Sugar Snap</p>
+              <p class="md text-neutral-900">NT$3,200</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Footer</title>
+  </head>
+  <body>
+    <!-- 優惠活動 -->
+    <div class="bg-primary-200 d-f j-c a-c py-24">
+      <p class="h4 h5-sm mr-24 me-sm-16">加入會員取得 9 折優惠</p>
+      <button type="button" class="btn btn-dark2">馬上註冊</button>
+    </div>
+
+    <nav class="py-64 py-sm-32">
+      <div class="container">
+        <ul class="d-f a-c j-b j-b d-sm-block">
+          <li class="left">
+            <a href="index.html">
+              <img src="data:image/png;base64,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" alt="Logo" />
+            </a>
+          </li>
+          <li class="right mr-40">
+            <a href="products.html" class="navbar-menu">商品列表</a>
+          </li>
+          <li class="right">
+            <a href="story.html" class="navbar-menu">品牌故事</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container section-lined mb-32"></div>
+
+    <footer class="footer container mb-64 py-sm-32 d-f f-d j-c a-c d-sm-block">
+      <p class="mb-4 footertext">Copyright ©2025 URBNSTYLE</p>
+      <p class="footertext">All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
+
+  </body>
+</html>

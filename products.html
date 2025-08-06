@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>products</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script type="module" crossorigin src="/web-layout-training-vite/assets/main-DiP8FwWK.js"></script>
+    <link rel="stylesheet" crossorigin href="/web-layout-training-vite/assets/main-TD1EdKtO.css">
+  </head>
+  <body>
+    <!-- 導覽列 -->
+<nav class="container py-16 py-sm-12 d-f a-c j-b">
+  <ul class="d-f a-c">
+    <li class="mr-48">
+      <a href="index.html">
+        <img src="data:image/png;base64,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" alt="Logo" />
+      </a>
+    </li>
+    <li class="mr-40 d-sm-none">
+      <a href="products.html" class="py-12">商品列表</a>
+    </li>
+    <li class="d-sm-none">
+      <a href="story.html" class="py-12">品牌故事</a>
+    </li>
+  </ul>
+  <a href="#" class="py-12"><i class="bi bi-person"></i></a>
+</nav>
+<!-- 導覽列 end-->
+
+    <main class="container px-12 py-32 px-md-12 px-sm-12 py-sm-12 mb-48">
+      <!-- 麵包屑導覽 -->
+      <nav class="mb-24 px-12 px-md-12 px-sm-12 mb-md-12">
+        <ol class="d-f">
+          <li class="breadcrumb-item">
+            <a href="index.html" class=".breadcrumb-link text-neutral-600"
+              >首頁</a
+            >
+          </li>
+          <li class="breadcrumb-item text-neutral-600">女鞋</li>
+          <li class="breadcrumb-item">所有商品</li>
+        </ol>
+      </nav>
+      <h3 class="h3 mb-24 px-12 px-md-12 px-sm-12">所有商品</h3>
+      <div class="row">
+        <!-- category -->
+        <div class="col-2 d-md-none">
+          <nav>
+            <ul class="category">
+              <li><a href="#" class="md py-8 active">所有商品</a></li>
+              <li><a href="#" class="md py-8">慢跑鞋</a></li>
+              <li><a href="#" class="md py-8">滑板鞋</a></li>
+              <li><a href="#" class="md py-8">厚底鞋</a></li>
+              <li><a href="#" class="md py-8">限定 / 聯名企劃</a></li>
+            </ul>
+          </nav>
+        </div>
+        <!-- 鞋子列表 -->
+        <div class="col-10 col-md-4">
+          <div class="row">
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-Cl8FNe7w.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-24">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-1-BIZSW1nx.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-24">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-2-GyU4Ri4z.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-24">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-3-D5oUDoCo.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-24">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-4-DwcqQOg6.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-24">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-5-R0LIsGpW.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-24">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-6-Clh1jU-Z.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-24">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-7-C5XsOByI.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2">
+              <div class="mb-48 mb-md-32">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-8-BXmoBUev.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+            <!-- 一款鞋 -->
+            <div class="col-4 col-md-2 d-none d-md-block">
+              <div class="mb-48 mb-md-32">
+                <a href="product.html">
+                  <img
+                    src="/web-layout-training-vite/assets/Product-Card-9-CKB90-KC.png"
+                    alt="PLATFORM 404"
+                    class="mb-12 mb-md-8"
+                  />
+                  <h6 class="h6 mb-4 mb-md-0">PLATFORM 404</h6>
+                  <p class="md">NT$2,600</p>
+                </a>
+              </div>
+            </div>
+            <!-- 一款鞋 結束 -->
+          </div>
+          <!-- paginatation -->
+          <ul class="d-f a-c j-c">
+            <li class="mr-12 page-item">
+              <button type="button" class="btn">
+                <a href="#"><i class="bi bi-chevron-left disabled"></i></a>
+              </button>
+            </li>
+            <li class="mr-8 page-item">
+              <button type="button" class="btn active">
+                <a href="#">1</a>
+              </button>
+            </li>
+            <li class="mr-8 page-item">
+              <button type="button" class="btn">
+                <a href="#">2</a>
+              </button>
+            </li>
+            <li class="mr-8 page-item">
+              <button type="button" class="btn">
+                <a href="#">3</a>
+              </button>
+            </li>
+            <li class="mr-8 page-item">
+              <button type="button" class="btn">
+                <a href="#">...</a>
+              </button>
+            </li>
+            <li class="mr-8 page-item">
+              <button type="button" class="btn">
+                <a href="#">10</a>
+              </button>
+            </li>
+            <li class="mr-12 page-item">
+              <button type="button" class="btn">
+                <a href="#"><i class="bi bi-chevron-right"></i></a>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Footer</title>
+  </head>
+  <body>
+    <!-- 優惠活動 -->
+    <div class="bg-primary-200 d-f j-c a-c py-24">
+      <p class="h4 h5-sm mr-24 me-sm-16">加入會員取得 9 折優惠</p>
+      <button type="button" class="btn btn-dark2">馬上註冊</button>
+    </div>
+
+    <nav class="py-64 py-sm-32">
+      <div class="container">
+        <ul class="d-f a-c j-b j-b d-sm-block">
+          <li class="left">
+            <a href="index.html">
+              <img src="data:image/png;base64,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" alt="Logo" />
+            </a>
+          </li>
+          <li class="right mr-40">
+            <a href="products.html" class="navbar-menu">商品列表</a>
+          </li>
+          <li class="right">
+            <a href="story.html" class="navbar-menu">品牌故事</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container section-lined mb-32"></div>
+
+    <footer class="footer container mb-64 py-sm-32 d-f f-d j-c a-c d-sm-block">
+      <p class="mb-4 footertext">Copyright ©2025 URBNSTYLE</p>
+      <p class="footertext">All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
+
+  </body>
+</html>
